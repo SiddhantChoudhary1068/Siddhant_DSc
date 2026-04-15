@@ -1,0 +1,48 @@
+{
+  "chart": {
+    "title": "Daily new confirmed COVID-19 cases & deaths per million people",
+    "subtitle": "7-day rolling average. Limited testing and challenges in the attribution of cause of death means the cases and deaths counts may not be accurate.",
+    "citation": "World Health Organization (2026); Population based on various sources (2024)",
+    "originalChartUrl": "https://ourworldindata.org/explorers/covid?overlay=download-data&Metric=Cases+and+Deaths&Interval=Cumulative&Relative+to+population=true&country=~IND",
+    "selection": [
+      "India"
+    ]
+  },
+  "columns": {
+    "Daily new confirmed cases of COVID-19 per million people (rolling 7-day average, right-aligned)": {
+      "titleShort": "New cases (per 1M)",
+      "titleLong": "New cases (per 1M)",
+      "descriptionProcessing": "This indicator is estimated by normalizing by population. We have used daily population estimates, which leads to changes in the denominator between datapoints from different days. For instance, the denominator for January 1st will be different to the one on January 2nd.",
+      "unit": "cases per million people",
+      "timespan": "",
+      "type": "Numeric",
+      "owidVariableId": 954550,
+      "shortName": "new_cases_per_million_7_day_avg_right",
+      "lastUpdated": "2026-01-22",
+      "nextUpdate": "2026-02-22",
+      "citationShort": "World Health Organization (2026); Population based on various sources (2024) – with minor processing by Our World in Data",
+      "citationLong": "World Health Organization (2026); Population based on various sources (2024) – with minor processing by Our World in Data. “New cases (per 1M)” [dataset]. World Health Organization, “COVID-19 Dashboard WHO COVID-19 Dashboard - Daily cases and deaths”; Various sources, “Population” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/954550.metadata.json"
+    },
+    "Daily new confirmed deaths due to COVID-19 per million people (rolling 7-day average, right-aligned)": {
+      "titleShort": "New deaths (per 1M)",
+      "titleLong": "New deaths (per 1M)",
+      "descriptionProcessing": "This indicator is estimated by normalizing by population. We have used daily population estimates, which leads to changes in the denominator between datapoints from different days. For instance, the denominator for January 1st will be different to the one on January 2nd.",
+      "unit": "deaths per million people",
+      "timespan": "",
+      "type": "Numeric",
+      "owidVariableId": 954551,
+      "shortName": "new_deaths_per_million_7_day_avg_right",
+      "lastUpdated": "2026-01-22",
+      "nextUpdate": "2026-02-22",
+      "citationShort": "World Health Organization (2026); Population based on various sources (2024) – with minor processing by Our World in Data",
+      "citationLong": "World Health Organization (2026); Population based on various sources (2024) – with minor processing by Our World in Data. “New deaths (per 1M)” [dataset]. World Health Organization, “COVID-19 Dashboard WHO COVID-19 Dashboard - Daily cases and deaths”; Various sources, “Population” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/954551.metadata.json"
+    }
+  },
+  "dateDownloaded": "2026-01-22",
+  "activeFilters": {
+    "country": "~IND",
+    "overlay": "download-data"
+  }
+}
